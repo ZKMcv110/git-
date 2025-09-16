@@ -113,7 +113,9 @@ git commit -m "初始提交"
    ```bash
    git remote add origin 你的远程仓库地址
    git push -u origin master
-   ```
+   ```如果遇到http网络问题用下面的ssh推送
+git remote set-url origin git@github.com:ZKMcv110/porcelain-restoration-game.git
+git push origin ZKMcv110-patch-1
 
 ## 5. 总结
 
